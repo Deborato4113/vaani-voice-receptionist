@@ -1,0 +1,8 @@
+# Only for letterspot (the spoken-letter model). Runs fine on a CPU.
+torch
+numpy
+scipy
+soundfile
+sounddevice   # only for letterspot.record
+httpx
+python-dotenv

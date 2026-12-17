@@ -1,0 +1,8 @@
+# Only for fine-tuning (Colab/Kaggle GPU). Not needed to run the receptionist.
+torch
+transformers>=4.46
+trl>=0.12
+peft>=0.13
+datasets>=2.20
+bitsandbytes>=0.43
+accelerate>=0.34

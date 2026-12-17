@@ -1,0 +1,9 @@
+pipecat-ai[webrtc,silero,deepgram,groq,elevenlabs,sarvam,local-smart-turn,runner]==1.18.0
+python-dotenv>=1.0
+tzdata>=2024.1          # time zones on Windows
+openai>=1.40
+google-api-python-client>=2.100
+google-auth>=2.30
+pytest>=8.0
+# Optional free local voice for development (English only):
+# pipecat-ai[kokoro]==1.18.0

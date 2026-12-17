@@ -1,0 +1,6 @@
+# Only for fine-tuning the turn model (scripts/train_turn_model.py). Not needed to run the bot.
+-r requirements.txt
+torch>=2.6
+transformers>=4.50
+onnx>=1.17
+onnxscript>=0.2

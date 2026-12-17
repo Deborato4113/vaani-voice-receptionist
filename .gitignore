@@ -1,0 +1,19 @@
+
+# sample data from scripts/make_demo_data.py
+*.onnx
+.env
+.venv/
+__pycache__/
+data/turn_clips/
+data/turns/
+demo/
+letterspot/data/
+letterspot/out/
+logs/
+models/
+results/
+service-account*.json
+smart_turn_audio_log/
+finetune/data/
+finetune/out/
+.pytest_cache/env

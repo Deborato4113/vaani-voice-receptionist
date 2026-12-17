@@ -1,0 +1,138 @@
+{
+  "name": "Sunrise Dental Clinic",
+  "agent_name": "Priya",
+  "timezone": "Asia/Kolkata",
+  "address": "2nd floor, Patia Square, Bhubaneswar",
+  "slot_step_minutes": 15,
+  "max_days_ahead": 30,
+  "min_minutes_notice": 30,
+  "hours": {
+    "mon": [
+      [
+        "10:00",
+        "13:30"
+      ],
+      [
+        "16:00",
+        "20:00"
+      ]
+    ],
+    "tue": [
+      [
+        "10:00",
+        "13:30"
+      ],
+      [
+        "16:00",
+        "20:00"
+      ]
+    ],
+    "wed": [
+      [
+        "10:00",
+        "13:30"
+      ],
+      [
+        "16:00",
+        "20:00"
+      ]
+    ],
+    "thu": [
+      [
+        "10:00",
+        "13:30"
+      ],
+      [
+        "16:00",
+        "20:00"
+      ]
+    ],
+    "fri": [
+      [
+        "10:00",
+        "13:30"
+      ],
+      [
+        "16:00",
+        "20:00"
+      ]
+    ],
+    "sat": [
+      [
+        "10:00",
+        "14:00"
+      ]
+    ],
+    "sun": []
+  },
+  "services": {
+    "consultation": {
+      "minutes": 30,
+      "price": "Rs 300",
+      "aliases": [
+        "checkup",
+        "check up",
+        "check-up",
+        "consult",
+        "dikhana",
+        "doctor ko dikhana",
+        "general"
+      ]
+    },
+    "cleaning": {
+      "minutes": 45,
+      "price": "Rs 800",
+      "aliases": [
+        "scaling",
+        "teeth cleaning",
+        "safai",
+        "polishing"
+      ]
+    },
+    "filling": {
+      "minutes": 60,
+      "price": "from Rs 1,000",
+      "aliases": [
+        "cavity",
+        "cavity filling",
+        "keeda"
+      ]
+    },
+    "root canal": {
+      "minutes": 90,
+      "price": "from Rs 4,500",
+      "aliases": [
+        "rct",
+        "root canal treatment"
+      ]
+    },
+    "extraction": {
+      "minutes": 45,
+      "price": "from Rs 700",
+      "aliases": [
+        "tooth removal",
+        "daant nikalna",
+        "remove tooth"
+      ]
+    }
+  },
+  "faq": {
+    "parking": "Free parking is available in the building basement.",
+    "payment": "We accept cash, UPI and all cards.",
+    "emergency": "For severe pain or swelling outside clinic hours, call the doctor's emergency line, which the staff will share on transfer.",
+    "insurance": "We give itemised bills you can claim with your insurer, but we do not do cashless insurance."
+  },
+  "holidays": {
+    "2026-12-25": "Christmas",
+    "2027-01-01": "New Year's Day",
+    "2027-01-26": "Republic Day"
+  },
+  "special_hours": {
+    "2026-12-31": [
+      [
+        "10:00",
+        "13:00"
+      ]
+    ]
+  }
+}
